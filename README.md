@@ -2,8 +2,7 @@
 
 Android developer based in Baku, Azerbaijan.
 
-I build native Android apps with Kotlin and Jetpack Compose, and I'm currently
-exploring Kotlin Multiplatform to share code between Android and iOS. I care
+I build native Android apps with Kotlin and Jetpack Compose. I care
 about clean architecture, thoughtful UI, and code that is easy to maintain.
 
 ### Stack
