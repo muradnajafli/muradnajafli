@@ -10,8 +10,11 @@ about clean architecture, thoughtful UI, and code that is easy to maintain.
 [![Stack](https://skillicons.dev/icons?i=kotlin,java,androidstudio,firebase,sqlite,git,github&theme=light)](https://skillicons.dev)
 
 **Languages** · Kotlin, Java
+
 **UI** · Jetpack Compose, Compose Multiplatform, XML Views
+
 **Data** · Room, SQLite, Realm, Firebase
+
 **Tools** · Android Studio, Git, Gradle
 
 ### Contact
